@@ -1,0 +1,14 @@
+
+
+
+#The goal of this program is to review if conditional statements and how to get user input
+
+print("Please enter your age: ")
+age = int(input())
+
+if age < 18:
+    print (f"You are {age} years old. You are a Minor.")
+elif age >= 18 and age <= 65:
+    print(f"You are {age} years old. You are an Adult.")
+else:
+    print(f"You are {age} years old. You are a Senior.")

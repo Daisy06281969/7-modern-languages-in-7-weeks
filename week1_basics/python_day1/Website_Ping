@@ -1,0 +1,7 @@
+
+#The goal of this program is to review for loops and lists
+
+websites = ["google.com", "linux.org", "reddit.com", "github.com", "youtube.com"]
+
+for site in websites:
+    print(f"Pinging {site}")
